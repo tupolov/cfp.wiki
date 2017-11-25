@@ -1,8 +1,8 @@
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Factions](#Factions)
-	- [Naming](#Naming)
-	- [Folder Structure](#Folder Structure)
+- [Factions](#factions)
+	- [Naming](#naming)
+	- [Folder Structure](#FolderStructure)
 	- [Classnames](#)
 		- [Units](#)
 		- [Vehicles](#)
