@@ -1,5 +1,3 @@
-# Standards
-
 ## Factions
 ### Naming
 State Actors - Faction class name should be in the following standard format:
@@ -40,7 +38,7 @@ Optional:
 * CfgGlasses.hpp (if adding custom face wear)\
 * CfgVests.hpp (if adding custom vests)
 
-There should also be a folder called data for all image/sound related assets.
+There should also be a folder called data for all image/sound related assets. I.e. b_usarmy\data
 
 ### Classnames
 
