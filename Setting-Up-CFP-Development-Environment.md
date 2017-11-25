@@ -8,11 +8,11 @@ This page describes how you can setup your development environment for CFP, allo
 - [4. Setup and Building](#4-setup-and-building)
 	- [4.1 Initial Setup](#41-initial-setup)
 	- [4.2 Creating a Test Build](#42-creating-a-test-build)
-	- [4.3 Adding factions and Committing changes to the repo](#)
-	- [4.3 Creating a Release Build (You don't need to do this)](#)
-- [7. File Patching](#)
-	- [7.1 Disabling CBA Function Caching](#)
-	- [7.2 Restrictions](#)
+	- [4.3 Adding factions and Committing changes to the repo](#43-adding-factions-and-committing-changes-to-the-repo)
+	- [4.3 Creating a Release Build (You don't need to do this)](#43-creating-a-release-build-you-don't-need-to-do-this)
+- [7. File Patching](#7-filepatching)
+	- [7.1 Disabling CBA Function Caching](#71-disabling-cba-function-caching)
+	- [7.2 Restrictions](#72-restrictions)
 
 ## 1. Requirements
 * Arma 3
