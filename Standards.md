@@ -94,6 +94,29 @@ For regular armed forces we recommend the following set of units and vehicles:
 ### Vehicle Crew and Gunners
 Please ensure that vehicles have the correct `crew` and `typicalCargo[]` config items. This will ensure the right driver and gunner is allocated to the vehicle.
 
+### Editor Sub-Categories
+For mission makers its good to have a sensible grouping of infantry units, particularly if they are different types of troops within the same faction. For example in the 3D editor you would have normal infantry listed under `Men (MTP)` while special forces might be listed under `Men (SAS)` etc. 
+
+In order to do this you should define custom editor sub-categories (above the CfgVehicles class in CfgVehicles.hpp):
+
+    class CfgEditorSubCategories
+    {
+        class CFP_EdSubcat_Personnel_DeltaForce { displayName = "Men (Delta Force)";  };
+        class CFP_EdSubcat_Personnel_Camo_UCP  { displayName = "Men (UCP)"; };
+    };
+
+and then for the unit (or its parent as shown):
+
+    class CUP_B_USArmy_Soldier_01;
+    class CUP_B_USArmy_Soldier_01_OCimport_01 : CUP_B_USArmy_Soldier_01 { 
+        scope = 0; 
+        class EventHandlers; 
+    };
+    class CUP_B_USArmy_Soldier_01_OCimport_02 : CUP_B_USArmy_Soldier_01_OCimport_01 { 
+        class EventHandlers; 
+        editorSubCategory = "CFP_EdSubcat_Personnel_Camo_UCP";
+    };
+
 ### Custom Assets and Textures
 * Faction custom models should be placed in the faction folder.
 * Faction custom textures and material files (RVMAT) should be placed in the faction\data folder.
@@ -141,16 +164,16 @@ To enable Randomisation do the following:
 2. For weapon Randomisation add the following to the unit config `randomWeaponProbability = N` where N is probability out of 100. Then add a config array for ALL of the weapon items, see example below.
 3. In the Init eventhandler add the call to the randomization function. Here are two examples when using the ALiVE_orbatCreator[] and when not.
 
-* Using ORBATRON for loadout:
+Using ORBATRON for loadout:
 
     class EventHandlers : EventHandlers {
         class CBA_Extended_EventHandlers : CBA_Extended_EventHandlers_base {};
         class ALiVE_orbatCreator {
-            init = "if (local (_this select 0)) then {_onSpawn = {_this = _this select 0;sleep 0.2; _backpack = gettext(configfile >> 'cfgvehicles' >> (typeof _this) >> 'backpack'); waituntil {sleep 0.2; backpack _this == _backpack};_loadout = getArray(configFile >> 'CfgVehicles' >> (typeOf _this) >> 'ALiVE_orbatCreator_loadout'); _this setunitloadout _loadout;[_this] call CFP_main_fnc_randomizeUnit;reload _this};_this spawn _onSpawn;(_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
+            init = "if (local (_this select 0)) then {_onSpawn = {_this = _this select 0;sleep 0.2; _backpack = gettext(configfile >> 'cfgvehicles' >> (typeof _this) >> 'backpack'); waituntil {sleep 0.2; backpack _this == _backpack};_loadout = getArray(configFile >> 'CfgVehicles' >> (typeOf _this) >> 'ALiVE_orbatCreator_loadout'); _this setunitloadout _loadout; [_this] call CFP_main_fnc_randomizeUnit; reload _this};_this spawn _onSpawn;(_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
         };
     };
 
-* Not using ORBATRON:
+Not using ORBATRON:
 
     class EventHandlers : EventHandlers {
         class ADDON {
@@ -158,7 +181,7 @@ To enable Randomisation do the following:
         };
     };
 
-#### Randomisation Examples
+#### Randomisation Config Examples
 
     randomGearProbability = 100;
     randomWeaponProbability = 100;
@@ -288,6 +311,7 @@ Artillery
    * Field Gun Battery (3)
    * Artillery Battery (3)
    * Rocket Battery (3)
+
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In `\x\cfp\addons\` we have a number of folder for common assets:
 
