@@ -103,7 +103,7 @@ For regular armed forces we recommend the following set of units and vehicles:
 ### Event Handlers & CBA Compatibility
 To ensure compatibility it's imperative that any new unit/vehicle define inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
 
-```Class grandparentClass;
+``Class grandparentClass;
 Class parentClass : grandparentClass {
     Class Eventhandlers;
 };
@@ -114,7 +114,7 @@ class myNewClass : parentClass {
             Init = "blah";
         };
     };
-};```
+};``
 
 ### Loadouts & Randomisation
 Loadouts should be configured using either standard config mechanism or ALiVE_orbatLoadout config array. 
@@ -128,7 +128,7 @@ To enable Randomisation do the following:
 
 #### Randomisation Examples
 
-```       randomGearProbability = 100;
+``       randomGearProbability = 100;
         randomWeaponProbability = 100;
 
         // Civilian clothes
@@ -180,7 +180,7 @@ To enable Randomisation do the following:
         	{"",0}, 0.9,
         	{"CUP_TimeBomb_M",2}, 0.2,
         	{"CUP_Mine_M",2}, 0.2
-        };```
+        };``
 
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In \x\cfp\addons\ we have a number of folder for common assets:
