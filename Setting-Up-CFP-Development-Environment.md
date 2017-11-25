@@ -2,8 +2,8 @@ This page describes how you can setup your development environment for CFP, allo
 
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [1. Requirements](#)
-- [2. Why so complicated?](#)
+- [1. Requirements](#requirements)
+- [2. Why so complicated?](#why-so-complicated)
 - [3. Getting Source Code](#)
 - [4. Setup and Building](#)
 	- [4.1 Initial Setup](#)
