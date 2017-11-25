@@ -9,10 +9,10 @@ This page describes how you can setup your development environment for CFP, allo
 	- [4.1 Initial Setup](#41-initial-setup)
 	- [4.2 Creating a Test Build](#42-creating-a-test-build)
 	- [4.3 Adding factions and Committing changes to the repo](#43-adding-factions-and-committing-changes-to-the-repo)
-	- [4.4 Creating a Release Build (You don't need to do this)](#44-creating-a-release-build-you-don't-need-to-do-this)
-- [7. File Patching](#7-file-patching)
-	- [7.1 Disabling CBA Function Caching](#71-disabling-cba-function-caching)
-	- [7.2 Restrictions](#72-restrictions)
+	- [4.4 Creating a Release Build (You don't need to do this)](#44-creating-a-release-build-you-dont-need-to-do-this)
+- [5. File Patching](#5-file-patching)
+	- [5.1 Disabling CBA Function Caching](#51-disabling-cba-function-caching)
+	- [5.2 Restrictions](#52-restrictions)
 
 ## 1. Requirements
 * Arma 3
@@ -76,7 +76,7 @@ To commit your faction to the repo, make sure you PULL recent changes from the G
 
 - https://help.github.com/desktop/guides/contributing-to-projects/committing-and-reviewing-changes-to-your-project/
 
-### 4.3 Creating a Release Build (You don't need to do this)
+### 4.4 Creating a Release Build (You don't need to do this)
 
 To create a complete build of CFP that you can use without the source files you will need to:
 
@@ -100,12 +100,12 @@ Different `make.py` command line options include:
 * <component1> <component2> - build only specified component(s) (incompatible with release)
 * force <component1> <component2> - force rebuild specified component(s) (incompatible with release)
 
-## 7. File Patching
+## 5. File Patching
 File Patching allows you to change the files in an addon while the game is running, requiring only a restart of the mission. This makes it great for debugging, as it cuts down the time required between tests. Note that this only works with PBOs created using MakePBO, which build.py uses.
 
 To run Arma 3 with file patching add the -filePatching startup parameter (since Arma 3 v1.50, file patching is disabled by default).
 
-### 7.1 Disabling CBA Function Caching
+### 5.1 Disabling CBA Function Caching
 By default CBA caches a compiled version of functions to reduce mission load times. This interferes with file patching. There are three ways to disable function caching:
 
 Load cba_cache_disable.pbo (included in CBA’s optional folder - simply move it to addons folder for the time being)
@@ -123,7 +123,7 @@ To only disable caching for a single module, hence greatly improving mission res
 `#define DISABLE_COMPILE_CACHE`
 All functions in module with DISABLE_COMPILE_CACHE line can be recompiled without mission restart with [] call CFP_PREP_RECOMPILE; command. You can add a addAction/keybind/pfeh with this code and use it for fast recompiling.
 
-### 7.2 Restrictions
+### 5.2 Restrictions
 Files must exist in the built PBOs for file patching to work. If you create a new file you must rebuild the PBO or Arma will not find it in your file paths.
 
 Configs are not patched during run time, only at load time. You do not have to rebuild a PBO to make config changes, just restart Arma. You can get around this though if you are on the dev branch of Arma 3 and running the diagnostic exe. That includes diag_mergeConfigFile which takes a full system path (as in diag_mergeConfigFile ["p:\x\cfp\addons\my_module\config.cpp"]) and allows you selectively reload config files.
