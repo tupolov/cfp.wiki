@@ -128,7 +128,7 @@ To enable Randomisation do the following:
 
 #### Randomisation Examples
 
-``       randomGearProbability = 100;
+//       randomGearProbability = 100;
         randomWeaponProbability = 100;
 
         // Civilian clothes
@@ -145,7 +145,7 @@ To enable Randomisation do the following:
             "CUP_V_I_RACS_Carrier_Vest_3", 0.25,
 	    "V_Chestrig_khk", 0.25
          };
-         BackpackList[] = {
+        BackpackList[] = {
             "SP_Modular1_Tan", 0.25,
             "B_AssaultPack_mcamo", 0.25,
             "B_AssaultPack_cbr", 0.25,
@@ -180,7 +180,7 @@ To enable Randomisation do the following:
         	{"",0}, 0.9,
         	{"CUP_TimeBomb_M",2}, 0.2,
         	{"CUP_Mine_M",2}, 0.2
-        };``
+        };
 
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In \x\cfp\addons\ we have a number of folder for common assets:
