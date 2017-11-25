@@ -49,6 +49,7 @@ Execute `setup.py` to create symbolic links to P-drive and Arma 3 directory requ
 Should the script fail, you can create the required links manually. First, create x folders both in your Arma 3 directory and on your P-drive. Then run the following commands as admin, replacing the text in brackets with the appropriate paths:
 
 `mklink /J "[Arma 3 installation folder]\x\cfp" "[location of the CFP project]"`
+
 `mklink /J "P:\x\cfp" "[location of the CFP project]"`
 
 Then, copy the cba folder from the tools folder to P:\x\cba. Create the x folder if needed. That folder contains the parts of the CBA source code that are required for the macros to work.
