@@ -139,28 +139,28 @@ To enable Randomisation do the following:
     };
 
 	// Basic Rigs
-	vestList[] = {
+    vestList[] = {
 	    "CUP_V_I_RACS_Carrier_Vest", 0.25,
             "CUP_V_I_RACS_Carrier_Vest_2", 0.25,
             "CUP_V_I_RACS_Carrier_Vest_3", 0.25,
 	    "V_Chestrig_khk", 0.25
          };
-        BackpackList[] = {
+    backpackList[] = {
             "SP_Modular1_Tan", 0.25,
             "B_AssaultPack_mcamo", 0.25,
             "B_AssaultPack_cbr", 0.25,
 	    "SP_Carryall_Tan", 0.2
-	};
+    };
 
-        insigniaList[] = {
+    insigniaList[] = {
             "MORALE", 0.5,
             "BLOOD", 0.5
-        };
+    };
 
-        grenadeList[] = {
+    grenadeList[] = {
         	{"HandGrenade",4}, 0.25,
 		{"MiniGrenade",4}, 0.25
-        };
+    };
 
         // 6-8 options
         rifleList[] = {
@@ -187,7 +187,7 @@ Any assets that may be used by multiple factions should be placed in our common 
 
 * models - common p3d models go here
 * uniforms - common uniform config and textures here
-I vests - common vest config and textures here
+* vests - common vest config and textures here
 * backpacks - common backpack config and textures here
 * headgear - common headgear config and textures here
 * glasses - common face wear
