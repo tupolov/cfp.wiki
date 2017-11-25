@@ -1,5 +1,4 @@
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
+**Table of Contents** 
 - [Factions](#factions)
 	- [Naming](#naming)
 	- [Folder Structure](#solder-structure)
