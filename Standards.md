@@ -16,15 +16,15 @@ Non-State Actors - Faction Naming
 
 Examples - CFP_O_IS, CFP_O_ALQAEDA, CFP_O_IRA
 
-Faction Classnames should always be in UPPERCASE. When defining unit faction ensure that you also use uppercase I.e. faction = "CFP_B_USARMY"
+Faction Classnames should always be in UPPERCASE. When defining unit faction ensure that you also use uppercase i.e. `faction = "CFP_B_USARMY"`
  
 ### Folder Structure
 All factions have their own folder under \x\cfp\addons\ this ensures that each faction has its own PBO. This allows groups to remove factions as needed.
 
-Faction folders should be named that same as their faction classname but without CPF_ I.e. b_usarmy. All folder names must be lowercase to ensure compatibility with Linux.
+Faction folders should be named the same as their faction classname but without `CPF_` i.e. `b_usarmy`. All folder names must be lowercase to ensure compatibility with Linux.
 
 Within the faction folder structure there should be the following files:
-* $PBOPREFIX*
+* $PBOPREFIX$
 * script_component.hpp
 * config.cpp
 * CfgPatches.hpp
@@ -40,11 +40,11 @@ Optional:
 * CfgGlasses.hpp (if adding custom face wear)\
 * CfgVests.hpp (if adding custom vests)
 
-There should also be a folder called data for all image/sound related assets. I.e. b_usarmy\data
+There should also be a folder called data for all image/sound related assets. I.e. `b_usarmy\data`
 
 ### Classnames
 
-In general Classnames should start with faction classname I.e. CFP_B_USARMY_Soldier_01, CFP_B_USARMY_Car_01.
+In general Classnames should start with faction classname i.e. CFP_B_USARMY_Soldier_01, CFP_B_USARMY_Car_01.
 
 For regular armed forces we recommend the following set of units and vehicles:
 
@@ -96,9 +96,9 @@ For regular armed forces we recommend the following set of units and vehicles:
 * Faction custom textures and material files (RVMAT) should be placed in the faction\data folder.
 * Faction UI icon images should be placed in the faction\data\UI folder.
 * Faction unit preview images should be placed in the faction\data\UI folder.
-* Faction UI icon images should be name using the faction classname I.e. icon_cfp_b_usarmy_car,paa
-* Faction textures should be named using faction classname i.e. cfp_b_usarmy_car_exterior.paa
-* Faction preview images should be named using faction classname i.e. preview_cfp_b_usarmy_car.paa
+* Faction UI icon images should be name using the faction classname i.e. `icon_cfp_b_usarmy_car.paa`
+* Faction textures should be named using faction classname i.e. `cfp_b_usarmy_car_exterior.paa`
+* Faction preview images should be named using faction classname i.e. `preview_cfp_b_usarmy_car.paa`
 
 ### Event Handlers & CBA Compatibility
 To ensure compatibility it's imperative that any new unit/vehicle define inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
@@ -124,7 +124,7 @@ If using ALiVE_orbatLoadout config array (created by ALiVE ORBATRON)) then ORBAT
 To enable Randomisation do the following:
 
 1. For gear Randomisation add the following to the unit config `randomGearProbability = N` where N is probability out of 100. Then add a config array for any of the equipment items, see example below.
-2. For weapon Randomisation add the following to the unit config `randomWeaponProbability = No where N is probability out of 100. Then add a config array for ALL of the weapon items, see example below.
+2. For weapon Randomisation add the following to the unit config `randomWeaponProbability = N` where N is probability out of 100. Then add a config array for ALL of the weapon items, see example below.
 
 #### Randomisation Examples
 
@@ -183,7 +183,7 @@ To enable Randomisation do the following:
         };
 
 ## Common Assets
-Any assets that may be used by multiple factions should be placed in our common asset folders. In \x\cfp\addons\ we have a number of folder for common assets:
+Any assets that may be used by multiple factions should be placed in our common asset folders. In `\x\cfp\addons\` we have a number of folder for common assets:
 
 * models - common p3d models go here
 * uniforms - common uniform config and textures here
