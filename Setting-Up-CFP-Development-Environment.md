@@ -84,22 +84,21 @@ Ensure .hpp is NOT in pboProject’s “Exclude From Pbo” list
 
 When the requirements are met:
 
-Execute make.py version increment_build <other-increment-args> force checkexternal release in the tools folder, replacing <other-increment-args> with the part of version you want to increment (options described below)
+Execute `make.py version increment_build <other-increment-args> force checkexternal release` in the tools folder, replacing `<other-increment-args>` with the part of version you want to increment (options described below)
 
 This will populate the release folder with binarized PBOs, compiled extensions, copied extras, bisigns and a bikey. Additionally, an archive file will also be created in the folder. The folder and archive handle like those of any other mod.
 
-Different make.py command line options include:
-
-version - update version number in all files and leave them in working directory (leaving this out will still update the version in all files present in the release folder, but they will be reverted to not disturb the working directory)
-increment_build - increments build version number
-increment_patch - increments patch version number (ignored with increment_minor or increment_major)
-increment_minor - increments minor version number and resets patch version number to 0 (ignored with increment_major)
-increment_major - increments major version number and resets minor and patch version numbers to 0
-force - force rebuild all PBOs, even those already present in the release directory (combined with compile it will also rebuild all extensions)
-checkexternal - check external references (incompatible only with <component1> <component2> and force <component1> <component2>)
-release - create release packages/archives
-<component1> <component2> - build only specified component(s) (incompatible with release)
-force <component1> <component2> - force rebuild specified component(s) (incompatible with release)
+Different `make.py` command line options include:
+* version - update version number in all files and leave them in working directory (leaving this out will still update the version in all files present in the release folder, but they will be reverted to not disturb the working directory)
+* increment_build - increments build version number
+* increment_patch - increments patch version number (ignored with increment_minor or increment_major)
+* increment_minor - increments minor version number and resets patch version number to 0 (ignored with increment_major)
+* increment_major - increments major version number and resets minor and patch version numbers to 0
+* force - force rebuild all PBOs, even those already present in the release directory (combined with compile it will also rebuild all extensions)
+* checkexternal - check external references (incompatible only with <component1> <component2> and force <component1> <component2>)
+*release - create release packages/archives
+* <component1> <component2> - build only specified component(s) (incompatible with release)
+* force <component1> <component2> - force rebuild specified component(s) (incompatible with release)
 
 ## 7. File Patching
 File Patching allows you to change the files in an addon while the game is running, requiring only a restart of the mission. This makes it great for debugging, as it cuts down the time required between tests. Note that this only works with PBOs created using MakePBO, which build.py uses.
