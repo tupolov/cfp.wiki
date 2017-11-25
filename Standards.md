@@ -91,6 +91,8 @@ For regular armed forces we recommend the following set of units and vehicles:
 * cfp_x_x_assault_boat_01
 * cfp_x_x_SDV_01
 
+Please ensure that vehicles have the correct `crew` and `typicalCargo[]` config items. This will ensure the right driver and gunner is allocated to the vehicle.
+
 ### Custom Assets and Textures
 * Faction custom models should be placed in the faction folder.
 * Faction custom textures and material files (RVMAT) should be placed in the faction\data folder.
@@ -116,8 +118,19 @@ To ensure compatibility it's imperative that any new unit/vehicle define inherit
         };
     };
 
-### Loadouts & Randomisation
-Loadouts should be configured using either standard config mechanism or ALiVE_orbatLoadout config array. 
+### CfgPatches
+Its very important that any unit, vehicle or weapon (weapons, uniforms etc) are defined in CfgPatches.hpp.
+
+### RequiredAddons
+Its extremely important that you list any addons that your faction relies upon. ORBATRON should generate this automatically. If not using ORBATRON you can still use it to generate your CfgPatches, simply import your existing faction into ORBATRON and then export the CfgPatches.
+
+### Unit Insignias
+Every unit should have an insignia assigned. We have imported Siege-A's insignia mod, so almost every insignia should be available. If none fit, use the BLOOD or MORALE insignias (see the randomization example to see how).
+
+### Load-outs & Randomization
+Ideally, each faction has a unique uniform i.e. BDU M81 or Field Uniform Multicam etc. There's a selection of uniforms available as common assets within CFP. You can even setup randomization for uniforms if appropriate/
+
+Load-outs should be configured using either standard config mechanism or ALiVE_orbatLoadout config array. 
 
 If using ALiVE_orbatLoadout config array (created by ALiVE ORBATRON)) then ORBATRON will also insert an Init EventHandlers to spawn this load out.
 
@@ -125,6 +138,21 @@ To enable Randomisation do the following:
 
 1. For gear Randomisation add the following to the unit config `randomGearProbability = N` where N is probability out of 100. Then add a config array for any of the equipment items, see example below.
 2. For weapon Randomisation add the following to the unit config `randomWeaponProbability = N` where N is probability out of 100. Then add a config array for ALL of the weapon items, see example below.
+3. In the Init eventhandler add the call to the randomization function. Here are two examples when using the ALiVE_orbatCreator[] and when not.
+
+* Using ORBATRON for loadout:
+    class EventHandlers : EventHandlers {
+        class CBA_Extended_EventHandlers : CBA_Extended_EventHandlers_base {};
+        class ALiVE_orbatCreator {
+            init = "if (local (_this select 0)) then {_onSpawn = {_this = _this select 0;sleep 0.2; _backpack = gettext(configfile >> 'cfgvehicles' >> (typeof _this) >> 'backpack'); waituntil {sleep 0.2; backpack _this == _backpack};_loadout = getArray(configFile >> 'CfgVehicles' >> (typeOf _this) >> 'ALiVE_orbatCreator_loadout'); _this setunitloadout _loadout;**[_this] call CFP_main_fnc_randomizeUnit**;reload _this};_this spawn _onSpawn;(_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
+        };
+    };
+* Not using ORBATRON:
+    class EventHandlers : EventHandlers {
+        class ADDON {
+            init = "if (local (_this select 0)) then { _onSpawn = { _this = _this select 0; sleep 0.2; **[_this] call CFP_main_fnc_randomizeUnit;** }; _this spawn _onSpawn; (_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
+        };
+    };
 
 #### Randomisation Examples
 
