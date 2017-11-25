@@ -21,7 +21,7 @@ Faction Classnames should always be in UPPERCASE. When defining unit faction ens
 ### Folder Structure
 All factions have their own folder under \x\cfp\addons\ this ensures that each faction has its own PBO. This allows groups to remove factions as needed.
 
-Faction folders should be named the same as their faction classname but without `CPF_` i.e. `b_usarmy`. All folder names must be lowercase to ensure compatibility with Linux.
+Faction folders should be named the same as their faction classname but without `CFP_` i.e. `b_usarmy`. All folder names must be lowercase to ensure compatibility with Linux.
 
 Within the faction folder structure there should be the following files:
 * $PBOPREFIX$
