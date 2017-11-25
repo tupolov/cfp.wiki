@@ -312,6 +312,18 @@ Artillery
    * Artillery Battery (3)
    * Rocket Battery (3)
 
+### Crates & Supplies
+
+### ALiVE Static Data
+
+### ACE3 Compatibility
+
+### Stringtables
+
+### Icons and Preview Image Generation
+
+### QA / User Acceptance Test
+
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In `\x\cfp\addons\` we have a number of folder for common assets:
 
