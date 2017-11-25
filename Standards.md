@@ -3,11 +3,11 @@
 State Actors - Faction class name should be in the following standard format:
 * Addon - CFP
 * Side - O | B | I | C
-* Country Code (based on Alpha-2 country codes) - I.e. US
+* Country Code (based on Alpha-2 country codes) - I.e. US (http://www.nationsonline.org/oneworld/country_code_list.htm)
 * Military Branch - I.e. Army, Navy, AirForce, Marines, Militia, Rebels
 * Theatre - WDL for Jungle/Woodladn, DES for Arid/Desert, SNW for Artic/Winter
 
-Examples - CFP_B_USARMY_DES, CFP_B_USCIA, CFP_B_UKARMY_DES, CFP_O_RUNAVY
+Examples - CFP_B_USARMY_DES, CFP_B_USCIA, CFP_B_GBARMY_DES, CFP_O_RUNAVY
  
 Non-State Actors - Faction Naming
 * Addon - CFP
