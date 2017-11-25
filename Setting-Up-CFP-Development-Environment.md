@@ -12,7 +12,7 @@ This page describes how you can setup your development environment for CFP, allo
 * CBA mod (release or development version)
 
 ## 2. Why so complicated?
-If you have made other mods you might be used to an easier build process. CFP, however, we wanted to have an automated way of testing, building and releasing our and we makes use of CBA macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. Additionally, Mikero’s Tools are stricter and report more errors than AddonBuilder does. The structure of this development environment also allows for file patching, which is very useful for debugging.
+If you have made other mods you might be used to an easier build process. CFP, however, we wanted to have an automated way of testing, building and releasing the mod and CFP makes use of CBA macros to simplify things and give the developer access to a better debug process, which requires a stricter build environment. Additionally, Mikero’s Tools are stricter and report more errors than AddonBuilder does. The structure of this development environment also allows for file patching, which is very useful for debugging.
 
 Not offering .exes for the Python scripts we use allows us to make easy changes without the hassle of compiling self-extracting exes all the time.
 
