@@ -1,3 +1,31 @@
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Factions](#)
+	- [Naming](#)
+	- [Folder Structure](#)
+	- [Classnames](#)
+		- [Units](#)
+		- [Vehicles](#)
+	- [Vehicle Crew and Gunners](#)
+	- [Editor Sub-Categories](#)
+	- [Custom Assets and Textures](#)
+	- [Event Handlers & CBA Compatibility](#)
+	- [CfgPatches](#)
+	- [RequiredAddons](#)
+	- [Unit Insignias](#)
+	- [Load-outs & Randomization](#)
+		- [Randomisation Config Examples](#)
+	- [Faction Groups](#)
+		- [Group Categories Classes](#)
+		- [Recommended Groups](#)
+	- [Crates & Supplies](#)
+	- [ALiVE Static Data](#)
+	- [ACE3 Compatibility](#)
+	- [Stringtables](#)
+	- [Icons and Preview Image Generation](#)
+	- [QA / User Acceptance Test](#)
+- [Common Assets](#)
+
 ## Factions
 ### Naming
 State Actors - Faction class name should be in the following standard format:
