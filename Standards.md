@@ -91,6 +91,7 @@ For regular armed forces we recommend the following set of units and vehicles:
 * cfp_x_x_assault_boat_01
 * cfp_x_x_SDV_01
 
+### Vehicle Crew and Gunners
 Please ensure that vehicles have the correct `crew` and `typicalCargo[]` config items. This will ensure the right driver and gunner is allocated to the vehicle.
 
 ### Custom Assets and Textures
@@ -119,10 +120,10 @@ To ensure compatibility it's imperative that any new unit/vehicle define inherit
     };
 
 ### CfgPatches
-Its very important that any unit, vehicle or weapon (weapons, uniforms etc) are defined in CfgPatches.hpp.
+Its very important that any unit, vehicle or weapon (weapons, uniforms etc) for you faction are defined in CfgPatches.hpp for your faction.
 
 ### RequiredAddons
-Its extremely important that you list any addons that your faction relies upon. ORBATRON should generate this automatically. If not using ORBATRON you can still use it to generate your CfgPatches, simply import your existing faction into ORBATRON and then export the CfgPatches.
+Its extremely important that you list any addons that your faction relies upon in CfgPatches `requiredAddons[]` config item. ORBATRON should generate this automatically. If not using ORBATRON you can still use it to generate your CfgPatches, simply import your existing faction into ORBATRON and then export the CfgPatches.
 
 ### Unit Insignias
 Every unit should have an insignia assigned. We have imported Siege-A's insignia mod, so almost every insignia should be available. If none fit, use the BLOOD or MORALE insignias (see the randomization example to see how).
@@ -141,16 +142,19 @@ To enable Randomisation do the following:
 3. In the Init eventhandler add the call to the randomization function. Here are two examples when using the ALiVE_orbatCreator[] and when not.
 
 * Using ORBATRON for loadout:
+
     class EventHandlers : EventHandlers {
         class CBA_Extended_EventHandlers : CBA_Extended_EventHandlers_base {};
         class ALiVE_orbatCreator {
-            init = "if (local (_this select 0)) then {_onSpawn = {_this = _this select 0;sleep 0.2; _backpack = gettext(configfile >> 'cfgvehicles' >> (typeof _this) >> 'backpack'); waituntil {sleep 0.2; backpack _this == _backpack};_loadout = getArray(configFile >> 'CfgVehicles' >> (typeOf _this) >> 'ALiVE_orbatCreator_loadout'); _this setunitloadout _loadout;**[_this] call CFP_main_fnc_randomizeUnit**;reload _this};_this spawn _onSpawn;(_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
+            init = "if (local (_this select 0)) then {_onSpawn = {_this = _this select 0;sleep 0.2; _backpack = gettext(configfile >> 'cfgvehicles' >> (typeof _this) >> 'backpack'); waituntil {sleep 0.2; backpack _this == _backpack};_loadout = getArray(configFile >> 'CfgVehicles' >> (typeOf _this) >> 'ALiVE_orbatCreator_loadout'); _this setunitloadout _loadout;[_this] call CFP_main_fnc_randomizeUnit;reload _this};_this spawn _onSpawn;(_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
         };
     };
+
 * Not using ORBATRON:
+
     class EventHandlers : EventHandlers {
         class ADDON {
-            init = "if (local (_this select 0)) then { _onSpawn = { _this = _this select 0; sleep 0.2; **[_this] call CFP_main_fnc_randomizeUnit;** }; _this spawn _onSpawn; (_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
+            init = "if (local (_this select 0)) then { _onSpawn = { _this = _this select 0; sleep 0.2; [_this] call CFP_main_fnc_randomizeUnit; }; _this spawn _onSpawn; (_this select 0) addMPEventHandler ['MPRespawn', _onSpawn];};";
         };
     };
 
@@ -159,20 +163,19 @@ To enable Randomisation do the following:
     randomGearProbability = 100;
     randomWeaponProbability = 100;
 
-     // Civilian clothes
     uniformList[] = {
 	    "U_BG_Guerilla2_1", 0.25,
 	    "U_BG_Guerilla2_2", 0.25,
 	     "U_BG_Guerilla2_3", 0.25
     };
 
-	// Basic Rigs
     vestList[] = {
 	    "CUP_V_I_RACS_Carrier_Vest", 0.25,
             "CUP_V_I_RACS_Carrier_Vest_2", 0.25,
             "CUP_V_I_RACS_Carrier_Vest_3", 0.25,
 	    "V_Chestrig_khk", 0.25
-         };
+    };
+    
     backpackList[] = {
             "SP_Modular1_Tan", 0.25,
             "B_AssaultPack_mcamo", 0.25,
@@ -190,26 +193,101 @@ To enable Randomisation do the following:
 		{"MiniGrenade",4}, 0.25
     };
 
-        // 6-8 options
-        rifleList[] = {
+    rifleList[] = {
         	{"CUP_arifle_M4A1_camo_Aim",{"CUP_30Rnd_556x45_Stanag",6}}, 0.4,
         	{"CUP_arifle_M4A3_desert_Aim_Flashlight",{"CUP_30Rnd_556x45_Stanag",6}}, 0.4,
         	{"CUP_arifle_M4A1_Aim",{"CUP_30Rnd_556x45_Stanag",6}}, 0.4,
         	{"CUP_arifle_AK74M",{"CUP_30Rnd_545x39_AK_M",6}}, 0.3
-        };
+    };
 
-        handgunList[] = {
+    handgunList[] = {
             {"CUP_hgun_Glock17",{"CUP_17Rnd_9x19_glock17",3}}, 0.8,
             {"CUP_hgun_M9",{"CUP_15Rnd_9x19_M9",3}}, 0.4, // M9
             {"CUP_hgun_Makarov",{"CUP_8Rnd_9x18_Makarov_M",3}}, 0.4
-        };
+    };
 
-        explosiveList[] = {
+    explosiveList[] = {
         	{"",0}, 0.9,
         	{"CUP_TimeBomb_M",2}, 0.2,
         	{"CUP_Mine_M",2}, 0.2
-        };
+    };
 
+### Faction Groups
+For regular armed forces we recommend the following group categories and groups:
+
+#### Group Categories Classes
+* Infantry
+* SpecOps
+* Motorized
+* Mechanized
+* Armored
+* Air
+* Artillery
+* Support
+* Naval
+
+**Do not create custom group categories!**
+
+#### Recommended Groups
+
+* Infantry
+    * Recon (2)
+    * Sentry (2)
+    * Sniper Pair (2)
+    * AT / Mortar / MG Static (2)
+    * Sniper Team (4)
+    * Fireteam (4)
+    * PL HQ (4)
+    * Coy HQ (5)
+    * (Mnvr) Support Section (6)
+    * (Rifle) Squad / Section (8) 
+    * Weapons Squad (8) / Team (4)
+    * MG Section (8) / Team (4)
+    * AT Section (8) / Team (4)
+    * AA Section (8) / Team (4)
+* SpecOps
+    * Recon (2)
+    * Fireteam (4)
+    * Squad (6)
+    * Assault Team (8)
+    * Motorized Recon (2)
+    * Motorized Fireteam (4)
+    * Motorized Squad (6)
+    * Motorized Assault Team (8)
+* Motorized
+    * Recon (2)
+    * Patrol (4)
+    * PL HQ (4)
+    * (Mnvr) Support Section (6)
+    * (Rifle) Squad / Section (8) 
+    * Weapons Squad (8) / Team (4)
+    * MG Section (8) / Team (4)
+    * AT Section (8) / Team (4)
+    * AA Section (8) / Team (4)
+* Mechanized
+    * Mechanized Coy HQ (2 Vehicles 5 Inf)
+    * Mechanized (Rifle) Squad / Section (2 vehicles 8 inf) 
+    * Mechanized AT/AA Section (8) / Team (4)
+* Armored
+    * Tank Platoon (3 Tanks)
+Air
+    * Support Heli (1)
+    * Attack Heli (1)
+    * Transport Heli (1)
+    * Attack Jet (1)
+    * Fighter Jet (1)
+    * SF Heli (1)
+Naval
+    * Diver Pair (2)
+    * Diver Team (4)
+    * Boat Team (4)
+    * Assault Boat (4-8)
+    * SDV Team (4 Divers, 1 SDV)
+Artillery
+   * Mortar (3)
+   * Field Gun Battery (3)
+   * Artillery Battery (3)
+   * Rocket Battery (3)
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In `\x\cfp\addons\` we have a number of folder for common assets:
 
