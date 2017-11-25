@@ -32,7 +32,7 @@ Navigate to tools folder in command line.
 
 Execute `setup.py` to create symbolic links to P-drive and Arma 3 directory required for building.
 
-Should the script fail, you can create the required links manually. First, create z folders both in your Arma 3 directory and on your P-drive. Then run the following commands as admin, replacing the text in brackets with the appropriate paths:
+Should the script fail, you can create the required links manually. First, create x folders both in your Arma 3 directory and on your P-drive. Then run the following commands as admin, replacing the text in brackets with the appropriate paths:
 
 `mklink /J "[Arma 3 installation folder]\x\cfp" "[location of the CFP project]"`
 `mklink /J "P:\x\cfp" "[location of the CFP project]"`
