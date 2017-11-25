@@ -2,12 +2,12 @@ This page describes how you can setup your development environment for CFP, allo
 
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [1. Requirements](#requirements)
-- [2. Why so complicated?](#why-so-complicated)
-- [3. Getting Source Code](#)
-- [4. Setup and Building](#)
-	- [4.1 Initial Setup](#)
-	- [4.2 Creating a Test Build](#)
+- [1. Requirements](#1-requirements)
+- [2. Why so complicated?](#2-why-so-complicated)
+- [3. Getting Source Code](#3-getting-source-code)
+- [4. Setup and Building](#4-setup-and-building)
+	- [4.1 Initial Setup](#41-initial-setup)
+	- [4.2 Creating a Test Build](#42-creating-a-test-build)
 	- [4.3 Adding factions and Committing changes to the repo](#)
 	- [4.3 Creating a Release Build (You don't need to do this)](#)
 - [7. File Patching](#)
