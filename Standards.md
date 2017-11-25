@@ -103,18 +103,18 @@ For regular armed forces we recommend the following set of units and vehicles:
 ### Event Handlers & CBA Compatibility
 To ensure compatibility it's imperative that any new unit/vehicle define inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
 
-``Class grandparentClass;
-Class parentClass : grandparentClass {
-    Class Eventhandlers;
-};
-class myNewClass : parentClass {
-    your config in here
-    Class EventHandlers: Eventhandlers {
-        Class ADDON {
-            Init = "blah";
+    Class grandparentClass;
+    Class parentClass : grandparentClass {
+        Class Eventhandlers;
+    };
+    class myNewClass : parentClass {
+        your config in here
+        Class EventHandlers: Eventhandlers {
+            Class ADDON {
+                Init = "blah";
+            };
         };
     };
-};``
 
 ### Loadouts & Randomisation
 Loadouts should be configured using either standard config mechanism or ALiVE_orbatLoadout config array. 
@@ -128,15 +128,15 @@ To enable Randomisation do the following:
 
 #### Randomisation Examples
 
-//       randomGearProbability = 100;
-        randomWeaponProbability = 100;
+    randomGearProbability = 100;
+    randomWeaponProbability = 100;
 
-        // Civilian clothes
-	uniformList[] = {
+     // Civilian clothes
+    uniformList[] = {
 	    "U_BG_Guerilla2_1", 0.25,
 	    "U_BG_Guerilla2_2", 0.25,
 	     "U_BG_Guerilla2_3", 0.25
-	};
+    };
 
 	// Basic Rigs
 	vestList[] = {
