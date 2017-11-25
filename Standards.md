@@ -103,7 +103,7 @@ For regular armed forces we recommend the following set of units and vehicles:
 ### Event Handlers & CBA Compatibility
 To ensure compatibility it's imperative that any new unit/vehicle define inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
 
-`Class grandparentClass;
+```Class grandparentClass;
 Class parentClass : grandparentClass {
     Class Eventhandlers;
 };
@@ -114,7 +114,7 @@ class myNewClass : parentClass {
             Init = "blah";
         };
     };
-};`
+};```
 
 ### Loadouts & Randomisation
 Loadouts should be configured using either standard config mechanism or ALiVE_orbatLoadout config array. 
@@ -128,7 +128,60 @@ To enable Randomisation do the following:
 
 #### Randomisation Examples
 
- 
+```       randomGearProbability = 100;
+        randomWeaponProbability = 100;
+
+        // Civilian clothes
+	uniformList[] = {
+	    "U_BG_Guerilla2_1", 0.25,
+	    "U_BG_Guerilla2_2", 0.25,
+	     "U_BG_Guerilla2_3", 0.25
+	};
+
+	// Basic Rigs
+	vestList[] = {
+	    "CUP_V_I_RACS_Carrier_Vest", 0.25,
+            "CUP_V_I_RACS_Carrier_Vest_2", 0.25,
+            "CUP_V_I_RACS_Carrier_Vest_3", 0.25,
+	    "V_Chestrig_khk", 0.25
+         };
+         BackpackList[] = {
+            "SP_Modular1_Tan", 0.25,
+            "B_AssaultPack_mcamo", 0.25,
+            "B_AssaultPack_cbr", 0.25,
+	    "SP_Carryall_Tan", 0.2
+	};
+
+        insigniaList[] = {
+            "MORALE", 0.5,
+            "BLOOD", 0.5
+        };
+
+        grenadeList[] = {
+        	{"HandGrenade",4}, 0.25,
+		{"MiniGrenade",4}, 0.25
+        };
+
+        // 6-8 options
+        rifleList[] = {
+        	{"CUP_arifle_M4A1_camo_Aim",{"CUP_30Rnd_556x45_Stanag",6}}, 0.4,
+        	{"CUP_arifle_M4A3_desert_Aim_Flashlight",{"CUP_30Rnd_556x45_Stanag",6}}, 0.4,
+        	{"CUP_arifle_M4A1_Aim",{"CUP_30Rnd_556x45_Stanag",6}}, 0.4,
+        	{"CUP_arifle_AK74M",{"CUP_30Rnd_545x39_AK_M",6}}, 0.3
+        };
+
+        handgunList[] = {
+            {"CUP_hgun_Glock17",{"CUP_17Rnd_9x19_glock17",3}}, 0.8,
+            {"CUP_hgun_M9",{"CUP_15Rnd_9x19_M9",3}}, 0.4, // M9
+            {"CUP_hgun_Makarov",{"CUP_8Rnd_9x18_Makarov_M",3}}, 0.4
+        };
+
+        explosiveList[] = {
+        	{"",0}, 0.9,
+        	{"CUP_TimeBomb_M",2}, 0.2,
+        	{"CUP_Mine_M",2}, 0.2
+        };```
+
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In \x\cfp\addons\ we have a number of folder for common assets:
 
@@ -138,6 +191,9 @@ I vests - common vest config and textures here
 * backpacks - common backpack config and textures here
 * headgear - common headgear config and textures here
 * glasses - common face wear
-* skin - common skin textures
+* faces - common skin textures
 * nvg - common nvg config and textures here
 * vehicles - common vehicle textures here
+* insignia - common insignias
+* main\functions - common functions
+* flags - internation flag textures
