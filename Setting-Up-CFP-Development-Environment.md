@@ -33,8 +33,8 @@ Not offering .exes for the Python scripts we use allows us to make easy changes 
 ## 3. Getting Source Code
 To actually get the CFP source code on your machine, it is recommended that you use Git. Tutorials for this are all around the web, and it allows you to track your changes and easily update your local copy. Here are the basics:
 
-1. Installing GitHub Desktop - https://help.github.com/desktop/guides/getting-started-with-github-desktop/installing-github-desktop/
-2. Clone our repo (https://github.com/tupolov/cfp.git) - https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/
+1. [Installing GitHub Desktop](https://help.github.com/desktop/guides/getting-started-with-github-desktop/installing-github-desktop/)
+2. [Clone our repo](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/) - Use `https://github.com/tupolov/cfp.git`
 
 If you just want to create a quick and dirty build, you can also directly download the source code using the “Download ZIP” button on the front page of the GitHub repo.
 
