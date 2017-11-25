@@ -1,5 +1,19 @@
 This page describes how you can setup your development environment for CFP, allowing you to properly build CFP and utilize file patching.
 
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [1. Requirements](#)
+- [2. Why so complicated?](#)
+- [3. Getting Source Code](#)
+- [4. Setup and Building](#)
+	- [4.1 Initial Setup](#)
+	- [4.2 Creating a Test Build](#)
+	- [4.3 Adding factions and Committing changes to the repo](#)
+	- [4.3 Creating a Release Build (You don't need to do this)](#)
+- [7. File Patching](#)
+	- [7.1 Disabling CBA Function Caching](#)
+	- [7.2 Restrictions](#)
+
 ## 1. Requirements
 * Arma 3
 * A proper installation of the Arma 3 Tools (available on Steam)
