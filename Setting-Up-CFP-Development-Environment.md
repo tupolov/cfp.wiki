@@ -1,6 +1,6 @@
 This page describes how you can setup your development environment for CFP, allowing you to properly build CFP and utilize file patching.
 
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+**Table of Contents**
 
 - [1. Requirements](#1-requirements)
 - [2. Why so complicated?](#2-why-so-complicated)
