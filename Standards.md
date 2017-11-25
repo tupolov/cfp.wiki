@@ -63,16 +63,27 @@ Faction preview images should be named using faction classname i.e. preview_cfp_
 To ensure compatibility it's imperative that any new unit/vehicle define inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
 
 `Class grandparentClass;`
+
 `Class parentClass : grandparentClass {`
+
     `Class Eventhandlers;`
+
 `};`
+
 `class myNewClass : parentClass {`
+
     `your config in here`
+
     `Class EventHandlers: Eventhandlers {`
+
         `Class ADDON {`
+
             `Init = "blah";`
+
         `};`
+
     `};`
+
 `};`
 
 ### Loadouts & Randomisation
