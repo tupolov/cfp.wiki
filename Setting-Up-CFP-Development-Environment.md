@@ -1,4 +1,4 @@
-This page describes how you can setup your development environment for CFP, allowing you to properly build CFP and utilize file patching.
+This page describes how you can setup your development environment for CFP, allowing you to properly validate, build and test the mod and take advantage of file patching.
 
 **Table of Contents**
 
