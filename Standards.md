@@ -122,7 +122,7 @@ For regular armed forces we recommend the following set of units and vehicles:
 Please ensure that vehicles have the correct `crew` and `typicalCargo[]` config items. This will ensure the right driver and gunner is allocated to the vehicle.
 
 ### Editor Sub-Categories
-For mission makers its good to have a sensible grouping of infantry units, particularly if they are different types of troops within the same faction. For example in the 3D editor you would have normal infantry listed under `Men (MTP)` while special forces might be listed under `Men (SAS)` etc. 
+For mission makers its good to have a sensible grouping of infantry units within the 3DEN interface, particularly if they are different types of troops within the same faction. For example in the 3D editor you would have normal infantry listed under `Men` or say `Men (MTP)` for Men in MTP camo, while special forces might be listed under `Men (SAS)` etc. 
 
 In order to do this you should define custom editor sub-categories (above the CfgVehicles class in CfgVehicles.hpp):
 
@@ -131,6 +131,7 @@ In order to do this you should define custom editor sub-categories (above the Cf
         class CFP_EdSubcat_Personnel_DeltaForce { displayName = "Men (Delta Force)";  };
         class CFP_EdSubcat_Personnel_Camo_UCP  { displayName = "Men (UCP)"; };
     };
+    class CfgVehicles...
 
 and then for the unit (or its parent as shown):
 
