@@ -155,7 +155,7 @@ and then for the unit (or its parent as shown):
 * Faction preview images should be named using faction classname i.e. `preview_cfp_b_usarmy_car.paa`
 
 ### Event Handlers & CBA Compatibility
-To ensure compatibility it's imperative that any new unit/vehicle define inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
+To ensure compatibility it's imperative that any new unit/vehicle defined inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
 
     Class grandparentClass;
     Class parentClass : grandparentClass {
