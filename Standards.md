@@ -340,6 +340,7 @@ Artillery
    * Rocket Battery (3)
 
 ### Crates & Supplies
+Each faction should have a set of ammo boxes that contain faction specific items. These crates should also support ACE3 logistics. For an example, [see this CUP config for Russian ammo crates]()
 
 ### ALiVE Static Data
 
