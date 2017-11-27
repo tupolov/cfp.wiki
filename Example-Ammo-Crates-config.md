@@ -1,11 +1,11 @@
-#define public 2
+    #define public 2
 
-#define mag_xx(a,b) class _xx_##a {magazine = CUP_##a; count = b;}
-#define weap_xx(a,b) class _xx_##a {weapon = CUP_##a; count = b;}
-#define item_xx(a,b) class _xx_##a {name = a; count = b;}
+    #define mag_xx(a,b) class _xx_##a {magazine = CUP_##a; count = b;}
+    #define weap_xx(a,b) class _xx_##a {weapon = CUP_##a; count = b;}
+    #define item_xx(a,b) class _xx_##a {name = a; count = b;}
 
-class cfgVehicles
-{
+    class cfgVehicles
+    {
 	class CUP_ReammoBox_EP1;
 	class CUP_ReammoBox;
 
