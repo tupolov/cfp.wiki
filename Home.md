@@ -10,7 +10,7 @@ The following pages should help:
     * [Example Quick Faction Config (using our template)](https://github.com/tupolov/cfp/tree/master/addons/o_regtemp)
     * [Example Manual Faction Config](https://github.com/tupolov/cfp/tree/master/addons/o_bokoharam)
 * Faction Standards
-    * [Our Faction standards](https://github.com/tupolov/cfp/wiki/Standards)
+    * [Our Faction standards (must read!)](https://github.com/tupolov/cfp/wiki/Standards)
     * [Example Ammo Crate config](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
     * [Example ALiVE Static Data](https://github.com/tupolov/cfp/wiki/Example-ALiVE-Logistics-Static-Data)
 * [List of unit/weapon/vehicle textures we are looking for.](https://github.com/tupolov/cfp/issues/47)
