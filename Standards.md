@@ -340,17 +340,22 @@ Artillery
    * Rocket Battery (3)
 
 ### Crates & Supplies
-Each faction should have a set of ammo boxes that contain faction specific items. These crates should also support ACE3 logistics. For an example, [see this CUP config for Russian ammo crates]()
+Each faction should have a set of ammo boxes that contain faction specific items. These crates should also support ACE3 logistics. For an example, [see this CUP config for Russian ammo crates](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
 
 ### ALiVE Static Data
+Each faction should have ALiVE logistics static data set. This ensures that ALiVE Military Logistics Commanders have the right assets to use to resupply troops in the field. For an example, [see this example for the British Army](https://github.com/tupolov/cfp/wiki/Example-ALiVE-Logistics-Static-Data)
 
 ### ACE3 Compatibility
+TBD
 
 ### Stringtables
+TBD
 
 ### Icons and Preview Image Generation
+Once your faction is complete you should generate a complete set of Preview images. This can be done using the either the ALiVE ORBATRON (TBC) or [BIS own in game function].(https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews)
 
 ### QA / User Acceptance Test
+Once finalised, ensure that the faction is tested in both SP and MP using ALiVE and VCOM. Test that units and vehicles get spawned correctly with the correct loadouts etc.
 
 ## Common Assets
 Any assets that may be used by multiple factions should be placed in our common asset folders. In `\x\cfp\addons\` we have a number of folder for common assets:
