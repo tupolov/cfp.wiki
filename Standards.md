@@ -171,7 +171,7 @@ To ensure compatibility it's imperative that any new unit/vehicle defined inheri
     };
 
 ### CfgPatches
-Its very important that any unit, vehicle or weapon (weapons, uniforms etc) for you faction are defined in CfgPatches.hpp for your faction.
+Its very important that any unit, vehicle or weapon (weapons, uniforms etc) for your faction are defined in its respective CfgPatches.hpp file using the `units[]` and `weapons[]` config items.
 
 ### RequiredAddons
 Its extremely important that you list any addons that your faction relies upon in CfgPatches `requiredAddons[]` config item. ORBATRON should generate this automatically. If not using ORBATRON you can still use it to generate your CfgPatches, simply import your existing faction into ORBATRON and then export the CfgPatches.
