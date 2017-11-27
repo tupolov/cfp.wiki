@@ -180,11 +180,11 @@ Its extremely important that you list any addons that your faction relies upon i
 Every unit should have an insignia assigned. We have imported Siege-A's insignia mod, so almost every insignia should be available. If none fit, use the BLOOD or MORALE insignias (see the randomization example to see how).
 
 ### Load-outs & Randomization
-Ideally, each faction has a unique uniform i.e. BDU M81 or Field Uniform Multicam etc. There's a selection of uniforms available as common assets within CFP. You can even setup randomization for uniforms if appropriate/
+Ideally, each faction has a unique uniform i.e. BDU M81 or Field Uniform Multicam etc. There's a selection of uniforms available as common assets within CFP. You can even setup randomization for uniforms if appropriate.
 
-Load-outs should be configured using either standard config mechanism or ALiVE_orbatLoadout config array. 
+Load-outs should be configured using either standard config mechanism or ALiVE_orbatcreator_Loadout config array. 
 
-If using ALiVE_orbatLoadout config array (created by ALiVE ORBATRON)) then ORBATRON will also insert an Init EventHandlers to spawn this load out.
+If using ALiVE_orbatcreator_Loadout config array (created by ALiVE ORBATRON) then ORBATRON will also insert an Init EventHandler to spawn this load out.
 
 To enable Randomisation do the following:
 
