@@ -349,6 +349,7 @@ Each faction should have a set of ammo boxes that contain faction specific items
 1. Go to Export and select Crates.
 1. Wait about 15-30 seconds, the crate config will be copied to the clipboard. 
 1. Open a text editor and paste the clipboard.
+1. Follow the instructions in the pasted text as to where to copy the code.
 
 These crates should also support ACE3 logistics (which will be the case if you edit the config to use CUP ammo crates as the parent). For an example, [see this CUP config for Russian ammo crates](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
 
