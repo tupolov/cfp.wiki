@@ -341,7 +341,15 @@ Artillery
    * Rocket Battery (3)
 
 ### Crates & Supplies
-Each faction should have a set of ammo boxes that contain faction specific items. These crates should also support ACE3 logistics. For an example, [see this CUP config for Russian ammo crates](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
+Each faction should have a set of ammo boxes that contain faction specific items. You can auto generate faction crate config using ALiVE ORBAT Creator:
+1. Simply start the ORBAT Creator.
+1. Select your faction.
+1. Go to Unit Editor.
+1. Select Import Units.
+1. Go to Export and select Crates.
+1. Wait about 15-30 seconds, the crate config will be copied to the clipboard. 
+1. Open a text editor and paste the clipboard.
+These crates should also support ACE3 logistics. For an example, [see this CUP config for Russian ammo crates](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
 
 ### ALiVE Static Data
 Each faction should have ALiVE logistics static data set. This ensures that ALiVE Military Logistics Commanders have the right assets to use to resupply troops in the field. For an example, [see this example for the British Army](https://github.com/tupolov/cfp/wiki/Example-ALiVE-Logistics-Static-Data)
