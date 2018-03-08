@@ -349,7 +349,8 @@ Each faction should have a set of ammo boxes that contain faction specific items
 1. Go to Export and select Crates.
 1. Wait about 15-30 seconds, the crate config will be copied to the clipboard. 
 1. Open a text editor and paste the clipboard.
-These crates should also support ACE3 logistics. For an example, [see this CUP config for Russian ammo crates](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
+
+These crates should also support ACE3 logistics (which will be the case if you edit the config to use CUP ammo crates as the parent). For an example, [see this CUP config for Russian ammo crates](https://github.com/tupolov/cfp/wiki/Example-Ammo-Crates-config)
 
 ### ALiVE Static Data
 Each faction should have ALiVE logistics static data set. This ensures that ALiVE Military Logistics Commanders have the right assets to use to resupply troops in the field. For an example, [see this example for the British Army](https://github.com/tupolov/cfp/wiki/Example-ALiVE-Logistics-Static-Data)
