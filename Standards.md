@@ -363,7 +363,9 @@ TBD
 TBD
 
 ### Icons and Preview Image Generation
-Once your faction is complete you should generate a complete set of Preview images. This can be done using the either the ALiVE ORBATRON (TBC) or [BIS own in game function](https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews).
+Once your faction is complete you should generate a complete set of Preview images. This can be done using the either the ALiVE ORBATRON (TBC) or [BIS own in game function](https://community.bistudio.com/wiki/Eden_Editor:_Configuring_Asset_Previews). Example code for the debug console:
+
+`0 = [1,"vehicles",[],[],["CFP_B_AFARMY"]] spawn BIS_fnc_exportEditorPreviews;`
 
 ### QA / User Acceptance Test
 Once finalised, ensure that the faction is tested in both SP and MP using ALiVE and VCOM. Test that units and vehicles get spawned correctly with the correct loadouts etc.
