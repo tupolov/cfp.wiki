@@ -149,10 +149,10 @@ and then for the unit (or its parent as shown):
 * Faction custom models should be placed in the faction folder.
 * Faction custom textures and material files (RVMAT) should be placed in the faction\data folder.
 * Faction UI icon images should be placed in the faction\data\UI folder.
-* Faction unit preview images should be placed in the faction\data\UI folder.
+* Faction unit preview images should be placed in the faction\data\preview folder.
 * Faction UI icon images should be name using the faction classname i.e. `icon_cfp_b_usarmy_car.paa`
 * Faction textures should be named using faction classname i.e. `cfp_b_usarmy_car_exterior.paa`
-* Faction preview images should be named using faction classname i.e. `preview_cfp_b_usarmy_car.paa`
+* Faction preview images should be named using faction classname i.e. `cfp_b_usarmy_car.JPG`
 
 ### Event Handlers & CBA Compatibility
 To ensure compatibility it's imperative that any new unit/vehicle defined inherits event handlers from its base class. ORBATRON generated faction units have this configured by default. Custom created factions should ensure the following when creating a config for a new unit/vehicle:
