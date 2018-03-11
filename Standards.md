@@ -27,7 +27,8 @@
 
 ## Factions
 ### Naming
-State Actors - Faction class name should be in the following standard format:
+#### State Actors
+Faction class name should be in the following standard format:
 * Addon - CFP
 * Side - O | B | I | C
 * Country Code (based on Alpha-2 country codes) - I.e. US (http://www.nationsonline.org/oneworld/country_code_list.htm)
@@ -36,7 +37,8 @@ State Actors - Faction class name should be in the following standard format:
 
 Examples - CFP_B_USARMY_DES, CFP_B_USCIA, CFP_B_GBARMY_DES, CFP_O_RUNAVY
  
-Non-State Actors - Faction Naming
+#### Non-State Actors
+Faction class name should be in the following standard format:
 * Addon - CFP
 * Side - O | B | I | C
 * Group Name - I.e. ALQAEDA, ALSHABAAB, IS, IRA
