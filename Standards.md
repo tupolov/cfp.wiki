@@ -323,20 +323,20 @@ For regular armed forces we recommend the following group categories and groups:
     * Mechanized AT/AA Section (8) / Team (4)
 * Armored
     * Tank Platoon (3 Tanks)
-Air
+* Air
     * Support Heli (1)
     * Attack Heli (1)
     * Transport Heli (1)
     * Attack Jet (1)
     * Fighter Jet (1)
     * SF Heli (1)
-Naval
+* Naval
     * Diver Pair (2)
     * Diver Team (4)
     * Boat Team (4)
     * Assault Boat (4-8)
     * SDV Team (4 Divers, 1 SDV)
-Artillery
+* Artillery
    * Mortar (3)
    * Field Gun Battery (3)
    * Artillery Battery (3)
